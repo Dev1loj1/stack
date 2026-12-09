@@ -11,7 +11,8 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(googletest)
 
-add_executable(DS_TESTS EasyExampleTest.cpp)
+add_executable(DS_TESTS EasyExampleTest.cpp StackTest.cpp)
+target_include_directories(DS_TESTS PRIVATE "${PROJECT_SOURCE_DIR}/Stack")
 target_link_libraries(DS_TESTS PRIVATE Algorithms GTest::gtest_main)
 
 include(GoogleTest)
